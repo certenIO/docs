@@ -1,5 +1,7 @@
 # Smart Contracts
 
+> This page describes the system before CERTEN's validators were stopped. For the present one see [kernel accounts](../kernel/README.md).
+
 The Certen smart contracts provide on-chain anchoring of Accumulate state, BLS ZK proof verification, and ERC-4337 account abstraction for ADI-governed cross-chain accounts.
 
 ## Core Contracts (EVM)

@@ -1,5 +1,7 @@
 # Certen Protocol
 
+> **Payments are carried by kernel accounts, without CERTEN validators.** See [kernel/README.md](kernel/README.md). What this page says about validators, miners, BLS signatures and the nine-phase cycle describes the system before the validators were stopped.
+
 Decentralized cross-chain proof infrastructure built on Accumulate, enabling trustless verification of digital identities and governance decisions across blockchain networks.
 
 ## Overview

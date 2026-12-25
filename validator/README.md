@@ -1,5 +1,7 @@
 # Independent Validator
 
+> This page describes the system before CERTEN's validators were stopped. For the present one see [kernel accounts](../kernel/README.md).
+
 The Independent Validator is the core consensus engine of the Certen Protocol, responsible for BFT consensus, 9-phase cryptographic proof generation, and anchoring Accumulate state to 13+ destination blockchains.
 
 ## Documentation Structure
