@@ -49,3 +49,5 @@ The result on Midnight is read by the same attestors, so the evidence file calls
 - The chain on which the kernel lives, up to its finality.
 - CERTEN for **speed**: if CERTEN stopped proving and relaying, a payment would wait until somebody else does it, and a light client that nobody has updated for 21 days closes for good.
   Your funds could then be moved only through another verifier that you had added before.
+- **An account cannot be recovered once the light clients of all its verifiers have closed.** Nobody can open it again: not CERTEN, not Accumulate, and there is no key or administrator that could. What it holds stays there for good.
+  So keep two verifiers whose light clients are both kept up to date, and look at their age from time to time.
