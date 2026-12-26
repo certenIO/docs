@@ -181,7 +181,7 @@ npm install && npm run dev
 |-------------|------------|----------|----------|
 | DevNet | localhost:26660 | Anvil | Local development |
 | Kermit | 206.191.154.164 | Sepolia | Testing |
-| Mainnet | mainnet.accumulatenetwork.io | Ethereum | Production |
+| Mainnet | mainnet.accumulatenetwork.io | Ethereum | Not offered yet |
 
 ## Documentation
 
