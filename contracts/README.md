@@ -14,9 +14,11 @@ The Certen smart contracts provide on-chain anchoring of Accumulate state, BLS Z
 
 ## Platform Status
 
+The state of the source code. What is served is in [networks.md](../networks.md): only the EVM contracts, on four test networks, and Midnight Preview.
+
 | Platform | Language | Status | Framework |
 |----------|----------|--------|-----------|
-| EVM (Ethereum, L2s) | Solidity | Production | Foundry |
+| EVM (Ethereum, L2s) | Solidity | In use on test networks | Foundry |
 | Solana | Rust (Anchor) | In development | Anchor |
 | CosmWasm | Rust | In development | cosmwasm-std |
 | NEAR | Rust | Planned | near-sdk |

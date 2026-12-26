@@ -66,6 +66,8 @@ Certen creates a unified identity layer using Accumulate's ADI system. A single 
 +------------------------------------------------------------------+
 ```
 
+The diagram shows every network that some repository has code for. Five test networks are served: see [networks.md](../networks.md).
+
 ## Component Descriptions
 
 ### Independent Validator (`independant_validator` - Go)

@@ -77,6 +77,8 @@ See [Setup & Deployment](setup-deployment.md) for the full configuration referen
 
 ### Supported Chains
 
+Networks for which the validator had code. Those that are served are in [networks.md](../networks.md).
+
 | Chain | Type | Strategy Implementation |
 |-------|------|------------------------|
 | Ethereum | EVM | `pkg/chain/strategy/ethereum.go` |
