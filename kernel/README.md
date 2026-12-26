@@ -1,7 +1,8 @@
 # Kernel accounts: how CERTEN carries a payment without validators
 
-This page describes the system from the day on which CERTEN's validators are stopped. The pages under `validator/` and `miner/` describe the system before that day and are kept for reference.
-CERTEN runs on test networks: Ethereum Sepolia, Base Sepolia, Arbitrum Sepolia and Telcoin Adiri, with Accumulate's Kermit test network.
+CERTEN's validators were stopped on 2026-12-26. This page describes the system since then. The pages under `validator/` and `miner/` describe the system before that day and are kept for reference.
+CERTEN runs on test networks: Ethereum Sepolia, Base Sepolia, Arbitrum Sepolia, Telcoin Adiri and Midnight Preview, with Accumulate's Kermit test network.
+The page describes the four EVM networks. Midnight works differently in one point, see "Midnight" below.
 
 ## The parts
 
@@ -22,6 +23,12 @@ CERTEN runs on test networks: Ethereum Sepolia, Base Sepolia, Arbitrum Sepolia a
 3. The prover makes the proof. This is most of the waiting time; it depends on how many payments are waiting.
 4. The relayer sends each chain its part. The kernel checks the proof, the time window and that the payment is new, and makes the calls: all of a chain's calls, or none.
 5. When the block is final, the outcome is written to Accumulate and the evidence file is ready. `certen proof verify FILE` checks it on your own machine, without asking CERTEN.
+
+## Midnight
+
+A Midnight contract cannot check these proofs itself today. Four attestors check them instead, each for itself, and sign; the kernel there makes the call when three of the four have signed.
+An attestor signs only what a zero-knowledge proof shows, but the kernel trusts the signatures, not the proof: three attestors that work together could sign something false. All four are run by CERTEN today.
+The result on Midnight is read by the same attestors, so the evidence file calls it `attested`, not `verified`.
 
 ## Limits you should know
 
