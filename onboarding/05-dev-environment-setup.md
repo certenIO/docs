@@ -1,5 +1,7 @@
 # Development Environment Setup
 
+> This page describes the system before CERTEN's validators were stopped. For the present one see [kernel accounts](../kernel/README.md) and [the networks that are served](../networks.md).
+
 This guide covers setting up a local development environment for the Certen Protocol.
 
 ## Prerequisites
@@ -325,4 +327,4 @@ curl http://localhost:4000
 |-------------|-------------------|----------|----------|
 | DevNet | `http://localhost:26660/v3` | Anvil (`localhost:8545`) | Local development |
 | Kermit | `http://206.191.154.164/v3` | Sepolia | Shared testing |
-| Mainnet | `mainnet.accumulatenetwork.io` | Ethereum Mainnet | Production |
+| Mainnet | `mainnet.accumulatenetwork.io` | Ethereum Mainnet | Not offered yet |

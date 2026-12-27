@@ -1,5 +1,7 @@
 # Ecosystem Overview
 
+> This page describes the system before CERTEN's validators were stopped. For the present one see [kernel accounts](../kernel/README.md) and [the networks that are served](../networks.md).
+
 The Certen Protocol bridges the Accumulate blockchain to external chains through cryptographic proofs and BFT consensus, enabling Accumulate Digital Identifiers (ADIs) to authorize transactions on any supported chain without centralized bridges.
 
 ## The Problem
@@ -65,6 +67,8 @@ Certen creates a unified identity layer using Accumulate's ADI system. A single 
 |  Solana | Cosmos | Aptos | Sui | NEAR | TRON | TON              |
 +------------------------------------------------------------------+
 ```
+
+The diagram shows every network that some repository has code for. Five test networks are served: see [networks.md](../networks.md).
 
 ## Component Descriptions
 

@@ -1,5 +1,7 @@
 # API Bridge
 
+> This page describes the system before CERTEN's validators were stopped. For the present one see [kernel accounts](../kernel/README.md) and [the networks that are served](../networks.md).
+
 The API Bridge is the HTTP gateway between frontend applications and the Accumulate network, providing REST endpoints for ADI management, intent submission, two-phase signing, and multi-chain account deployment.
 
 ## API Endpoint Summary

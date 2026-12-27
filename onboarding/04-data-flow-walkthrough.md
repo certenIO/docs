@@ -1,5 +1,7 @@
 # Data Flow Walkthrough
 
+> This page describes the system before CERTEN's validators were stopped. For the present one see [kernel accounts](../kernel/README.md) and [the networks that are served](../networks.md).
+
 This document traces four concrete scenarios end-to-end through the Certen Protocol, showing which repositories participate, what protocols are used, and how data transforms at each step.
 
 ## Scenario 1: Creating an ADI

@@ -1,5 +1,7 @@
 # Certen Miner Documentation
 
+> This page describes the system before CERTEN's validators were stopped. For the present one see [kernel accounts](../kernel/README.md).
+
 Comprehensive technical docs for the Certen Miners, designed to enable devs to understand, contribute to, and extend the system with current implementation fidelity
 
 ### Documentation Structure

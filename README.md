@@ -1,10 +1,12 @@
 # Certen Protocol
 
+> **Payments are carried by kernel accounts, without CERTEN validators.** See [kernel/README.md](kernel/README.md). What this page says about validators, miners, BLS signatures and the nine-phase cycle describes the system before the validators were stopped.
+
 Decentralized cross-chain proof infrastructure built on Accumulate, enabling trustless verification of digital identities and governance decisions across blockchain networks.
 
 ## Overview
 
-The Certen Protocol is a multi-layer system that bridges the Accumulate blockchain to external chains (Ethereum, Solana, Cosmos, and others) through cryptographic proofs and BFT consensus. It enables Accumulate Digital Identifiers (ADIs) to authorize transactions on any supported chain without requiring centralized bridges or custodians.
+The Certen Protocol is a multi-layer system that bridges the Accumulate blockchain to external chains through cryptographic proofs and BFT consensus. It enables Accumulate Digital Identifiers (ADIs) to authorize transactions on any supported chain without requiring centralized bridges or custodians. Five test networks are served today: see [networks.md](networks.md).
 
 The protocol operates through a network of independent validators that generate Merkle proofs and BLS aggregate signatures, which are then anchored to destination chains via smart contracts. Independent miners audit these proofs using memory-hard proof-of-work to ensure validator honesty.
 
@@ -181,7 +183,7 @@ npm install && npm run dev
 |-------------|------------|----------|----------|
 | DevNet | localhost:26660 | Anvil | Local development |
 | Kermit | 206.191.154.164 | Sepolia | Testing |
-| Mainnet | mainnet.accumulatenetwork.io | Ethereum | Production |
+| Mainnet | mainnet.accumulatenetwork.io | Ethereum | Not offered yet |
 
 ## Documentation
 
@@ -386,17 +388,14 @@ See individual repository READMEs for production deployment guides including:
 
 ### Current (v1.0)
 
-- EVM chain support (Ethereum, Arbitrum, Optimism, Base)
+- Test networks Ethereum Sepolia, Base Sepolia, Arbitrum Sepolia, Telcoin Adiri and Midnight Preview ([networks.md](networks.md))
 - ED25519/secp256k1/BLS key support
 - Single and multi-leg transaction intents
 - On-demand and batched proof generation
 
 ### Planned (v2.0)
 
-- Solana program deployment
-- CosmWasm contract support
-- Move (Aptos/Sui) module support
-- TON and NEAR integration
+- Other networks, in the order of [networks.md](networks.md)
 - Mobile wallet support
 
 ## License

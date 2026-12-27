@@ -1,5 +1,7 @@
 # Glossary
 
+> This page describes the system before CERTEN's validators were stopped. For the present one see [kernel accounts](../kernel/README.md) and [the networks that are served](../networks.md).
+
 Alphabetical reference of key terms used across the Certen Protocol documentation.
 
 ---

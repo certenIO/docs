@@ -1,5 +1,7 @@
 # Architecture Deep Dive
 
+> This page describes the system before CERTEN's validators were stopped. For the present one see [kernel accounts](../kernel/README.md) and [the networks that are served](../networks.md).
+
 This document explains the internal architecture of the Certen Protocol, covering system layers, trust boundaries, the proof cycle, governance model, and intent protocol.
 
 ## System Layers
@@ -34,6 +36,8 @@ The Certen Protocol is organized into four layers, each with distinct responsibi
 |  [Accumulate]  [Ethereum/EVM]  [Solana]  [Cosmos]  [Others]           |
 +-----------------------------------------------------------------------+
 ```
+
+Five test networks are served, not every network named here: see [networks.md](../networks.md).
 
 ## Trust Model and Security Boundaries
 
