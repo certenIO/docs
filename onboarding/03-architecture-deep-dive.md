@@ -35,6 +35,8 @@ The Certen Protocol is organized into four layers, each with distinct responsibi
 +-----------------------------------------------------------------------+
 ```
 
+Five test networks are served, not every network named here: see [networks.md](../networks.md).
+
 ## Trust Model and Security Boundaries
 
 ### Boundary 1: Key Vault (User Trust Domain)
