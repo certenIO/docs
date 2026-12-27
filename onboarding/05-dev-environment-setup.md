@@ -1,5 +1,7 @@
 # Development Environment Setup
 
+> This page describes the system before CERTEN's validators were stopped. For the present one see [kernel accounts](../kernel/README.md) and [the networks that are served](../networks.md).
+
 This guide covers setting up a local development environment for the Certen Protocol.
 
 ## Prerequisites

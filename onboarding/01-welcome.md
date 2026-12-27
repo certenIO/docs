@@ -1,5 +1,7 @@
 # Welcome to the Certen Protocol
 
+> This page describes the system before CERTEN's validators were stopped. For the present one see [kernel accounts](../kernel/README.md) and [the networks that are served](../networks.md).
+
 The Certen Protocol is decentralized cross-chain proof infrastructure built on the Accumulate blockchain, enabling trustless verification of digital identities and governance decisions across 13+ blockchain networks without centralized bridges or custodians.
 
 ## How to Use This Documentation

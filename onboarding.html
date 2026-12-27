@@ -1313,6 +1313,11 @@
 </head>
 <body>
 
+<p style="margin:0;padding:12px 20px;background:#fff3cd;color:#4a3b00;font-size:15px;">
+    <strong>This page is from before December 2026.</strong> CERTEN runs without validators now: a zero-knowledge light client and an account contract (the kernel) check each payment.
+    How that works is in <a href="kernel/README.md">kernel/</a>; which networks are served is in <a href="networks.md">networks.md</a>. Where this page says otherwise, those are right.
+</p>
+
 <!-- ===== TOP BANNER ===== -->
 <div class="top-banner" id="topBanner">
     <i class="fa-solid fa-circle-info"></i>
@@ -1473,43 +1478,22 @@
                 <div class="arch-layer-label"><span class="dot" style="background: var(--primary-orange);"></span> Blockchain Layer</div>
                 <div class="arch-boxes" style="gap: 8px;">
                     <div class="arch-box" style="border-left-color: var(--primary-orange); flex: unset; min-width: unset; padding: 10px 14px;">
-                        <div class="arch-box-title" style="font-size: 12px;">Accumulate</div>
+                        <div class="arch-box-title" style="font-size: 12px;">Accumulate (Kermit test network)</div>
                     </div>
                     <div class="arch-box" style="border-left-color: var(--primary-orange); flex: unset; min-width: unset; padding: 10px 14px;">
-                        <div class="arch-box-title" style="font-size: 12px;">Ethereum</div>
+                        <div class="arch-box-title" style="font-size: 12px;">Ethereum Sepolia</div>
                     </div>
                     <div class="arch-box" style="border-left-color: var(--primary-orange); flex: unset; min-width: unset; padding: 10px 14px;">
-                        <div class="arch-box-title" style="font-size: 12px;">Arbitrum</div>
+                        <div class="arch-box-title" style="font-size: 12px;">Base Sepolia</div>
                     </div>
                     <div class="arch-box" style="border-left-color: var(--primary-orange); flex: unset; min-width: unset; padding: 10px 14px;">
-                        <div class="arch-box-title" style="font-size: 12px;">Optimism</div>
+                        <div class="arch-box-title" style="font-size: 12px;">Arbitrum Sepolia</div>
                     </div>
                     <div class="arch-box" style="border-left-color: var(--primary-orange); flex: unset; min-width: unset; padding: 10px 14px;">
-                        <div class="arch-box-title" style="font-size: 12px;">Base</div>
+                        <div class="arch-box-title" style="font-size: 12px;">Telcoin Adiri</div>
                     </div>
                     <div class="arch-box" style="border-left-color: var(--primary-orange); flex: unset; min-width: unset; padding: 10px 14px;">
-                        <div class="arch-box-title" style="font-size: 12px;">Polygon</div>
-                    </div>
-                    <div class="arch-box" style="border-left-color: var(--primary-orange); flex: unset; min-width: unset; padding: 10px 14px;">
-                        <div class="arch-box-title" style="font-size: 12px;">Solana</div>
-                    </div>
-                    <div class="arch-box" style="border-left-color: var(--primary-orange); flex: unset; min-width: unset; padding: 10px 14px;">
-                        <div class="arch-box-title" style="font-size: 12px;">Cosmos</div>
-                    </div>
-                    <div class="arch-box" style="border-left-color: var(--primary-orange); flex: unset; min-width: unset; padding: 10px 14px;">
-                        <div class="arch-box-title" style="font-size: 12px;">Aptos</div>
-                    </div>
-                    <div class="arch-box" style="border-left-color: var(--primary-orange); flex: unset; min-width: unset; padding: 10px 14px;">
-                        <div class="arch-box-title" style="font-size: 12px;">Sui</div>
-                    </div>
-                    <div class="arch-box" style="border-left-color: var(--primary-orange); flex: unset; min-width: unset; padding: 10px 14px;">
-                        <div class="arch-box-title" style="font-size: 12px;">NEAR</div>
-                    </div>
-                    <div class="arch-box" style="border-left-color: var(--primary-orange); flex: unset; min-width: unset; padding: 10px 14px;">
-                        <div class="arch-box-title" style="font-size: 12px;">TRON</div>
-                    </div>
-                    <div class="arch-box" style="border-left-color: var(--primary-orange); flex: unset; min-width: unset; padding: 10px 14px;">
-                        <div class="arch-box-title" style="font-size: 12px;">TON</div>
+                        <div class="arch-box-title" style="font-size: 12px;">Midnight Preview</div>
                     </div>
                 </div>
             </div>
@@ -1904,7 +1888,7 @@
                 <ul class="repo-features">
                     <li>30+ REST endpoints for ADI &amp; identity operations</li>
                     <li>Two-phase signing protocol (prepare &rarr; sign &rarr; submit)</li>
-                    <li>Multi-chain account deployment (EVM, Solana, Aptos, Sui, NEAR, TRON, TON)</li>
+                    <li>Account deployment on the five test networks that are served (<a href="networks.md">networks.md</a>)</li>
                     <li>Stateless design &mdash; no database required</li>
                 </ul>
                 <details>
@@ -1975,7 +1959,7 @@
                     <li>CertenAnchorV3 &mdash; Accumulate state root storage with Merkle verification</li>
                     <li>BLSZKVerifier &mdash; Groth16 ZK-SNARK proof verification (~220K gas)</li>
                     <li>ERC-4337 account abstraction linked to ADI governance</li>
-                    <li>Solana (Anchor), CosmWasm, NEAR, Move platforms in development</li>
+                    <li>Code for other networks (Solana, CosmWasm, NEAR, Move) is not served: see <a href="networks.md">networks.md</a></li>
                 </ul>
                 <details>
                     <summary>Key Commands</summary>

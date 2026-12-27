@@ -1,5 +1,7 @@
 # Ecosystem Overview
 
+> This page describes the system before CERTEN's validators were stopped. For the present one see [kernel accounts](../kernel/README.md) and [the networks that are served](../networks.md).
+
 The Certen Protocol bridges the Accumulate blockchain to external chains through cryptographic proofs and BFT consensus, enabling Accumulate Digital Identifiers (ADIs) to authorize transactions on any supported chain without centralized bridges.
 
 ## The Problem
